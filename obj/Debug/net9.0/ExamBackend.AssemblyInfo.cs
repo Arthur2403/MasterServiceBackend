@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExamBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+20af20c1232279c08132a2f699b00a09a60e4374")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b4ec564d696ab79ffa2fea91557a2ea823217648")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExamBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExamBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

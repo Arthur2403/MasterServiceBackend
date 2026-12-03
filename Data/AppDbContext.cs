@@ -1,15 +1,15 @@
 ﻿using ExamBackend.Models;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
-namespace ExamBackend.Data
-{
-    public class AppDbContext : DbContext
-    {
-        public AppDbContext(DbContextOptions<AppDbContext> options)
-        : base(options)
-        {
-        }
+namespace ExamBackend.Data;
 
-        public DbSet<Service> Services => Set<Service>();
+public class AppDbContext : IdentityDbContext<ApplicationUser>
+{
+    public AppDbContext(DbContextOptions<AppDbContext> options)
+        : base(options)
+    {
     }
+
+    public DbSet<Service> Services => Set<Service>();
 }
