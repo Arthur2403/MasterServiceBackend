@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Pkmb/Lw9UQU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\38095\\source\\repos\\ExamBackend\\ExamBackend\\ExamBackend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\38095\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.6\\microsoft.aspnetcore.openapi.9.0.6.nupkg.sha512",
+    "C:\\Users\\38095\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
