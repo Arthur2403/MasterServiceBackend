@@ -165,10 +165,9 @@ C:\Users\38095\source\repos\ExamBackend\ExamBackend\bin\Debug\net9.0\Microsoft.E
 C:\Users\38095\source\repos\ExamBackend\ExamBackend\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\38095\source\repos\ExamBackend\ExamBackend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\38095\source\repos\ExamBackend\ExamBackend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
-C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\staticwebassets\msbuild.ExamBackend.Microsoft.AspNetCore.StaticWebAssets.props
-C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\staticwebassets\msbuild.ExamBackend.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
-C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\staticwebassets\msbuild.build.ExamBackend.props
-C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.ExamBackend.props
-C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.ExamBackend.props
-C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\staticwebassets.pack.json
-C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\38095\source\repos\ExamBackend\ExamBackend\bin\Debug\net9.0\appsettings.Production.json
+C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\38095\source\repos\ExamBackend\ExamBackend\obj\Debug\net9.0\staticwebassets.build.json.cache
