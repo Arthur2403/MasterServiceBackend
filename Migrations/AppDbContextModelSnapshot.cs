@@ -114,6 +114,32 @@ namespace ExamBackend.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Services");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            BasePrice = 800m,
+                            Description = "Desc 1",
+                            IsActive = true,
+                            Title = "Test1"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            BasePrice = 600m,
+                            Description = "Desc 2",
+                            IsActive = true,
+                            Title = "Test2"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            BasePrice = 350m,
+                            Description = "Desc 3",
+                            IsActive = true,
+                            Title = "Test3"
+                        });
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
