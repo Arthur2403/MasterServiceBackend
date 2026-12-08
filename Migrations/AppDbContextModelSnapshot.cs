@@ -120,26 +120,69 @@ namespace ExamBackend.Migrations
                         {
                             Id = 1,
                             BasePrice = 800m,
-                            Description = "Desc 1",
+                            Description = "Cheap and high quality service of expert gardener, work with flowers, decorative bushes and trees",
                             IsActive = true,
-                            Title = "Test1"
+                            Title = "Gardener"
                         },
                         new
                         {
                             Id = 2,
                             BasePrice = 600m,
-                            Description = "Desc 2",
+                            Description = "Work with pipes, toilets, sinks(5 years of expirience)",
                             IsActive = true,
-                            Title = "Test2"
+                            Title = "Plumber"
                         },
                         new
                         {
                             Id = 3,
                             BasePrice = 350m,
-                            Description = "Desc 3",
+                            Description = "Provide great service for repearing and cleaning cars(Do not work with vintage cars)",
                             IsActive = true,
-                            Title = "Test3"
+                            Title = "Car mechanic"
                         });
+                });
+
+            modelBuilder.Entity("ExamBackend.Models.ServiceOrder", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime>("CreatedAtUtc")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("CustomerContact")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("CustomerName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Notes")
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("ServiceId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("Status")
+                        .HasColumnType("int");
+
+                    b.Property<decimal>("TotalPrice")
+                        .HasColumnType("decimal(18,2)");
+
+                    b.Property<string>("UserId")
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("ServiceId");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("Orders");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>
@@ -273,6 +316,24 @@ namespace ExamBackend.Migrations
                     b.HasKey("UserId", "LoginProvider", "Name");
 
                     b.ToTable("AspNetUserTokens", (string)null);
+                });
+
+            modelBuilder.Entity("ExamBackend.Models.ServiceOrder", b =>
+                {
+                    b.HasOne("ExamBackend.Models.Service", "Service")
+                        .WithMany()
+                        .HasForeignKey("ServiceId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("ExamBackend.Models.ApplicationUser", "User")
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.SetNull);
+
+                    b.Navigation("Service");
+
+                    b.Navigation("User");
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRoleClaim<string>", b =>
